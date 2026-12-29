@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: online-food-ordering
+    runtime: docker
+    plan: free
+    healthCheckPath: /index.php
+    envVars:
+      - key: CLOUDFLARE_ACCOUNT_ID
+        value: 87a5e5b3e1dc0447e941d4a538572219
+      - key: CLOUDFLARE_D1_DATABASE_ID
+        value: 585eb6da-c84b-4a60-8b71-9a59acec01c8
+      - key: CLOUDFLARE_D1_DATABASE_NAME
+        value: onlinefoodordering
+      - key: CLOUDFLARE_API_TOKEN
+        sync: false
