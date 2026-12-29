@@ -1,4 +1,4 @@
-    <?php
+<?php
 include('login_m.php'); // Includes Login Script
 
 if(isset($_SESSION['login_user1'])){
